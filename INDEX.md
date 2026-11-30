@@ -27,3 +27,4 @@
 | 2026-11-25 | 光伏组件 EL 图像缺陷 CNN 分类 | [works/2026-11-25-cnn-pv-el-defect](./works/2026-11-25-cnn-pv-el-defect/README.md) |
 | 2026-11-26 | 日前电价预测 LEAR 与 DNN 对比 | [works/2026-11-26-epf-day-ahead-lear-dnn](./works/2026-11-26-epf-day-ahead-lear-dnn/README.md) |
 | 2026-11-27 | 风机功率曲线异常点识别与清洗 | [works/2026-11-27-wind-power-curve-cleaning](./works/2026-11-27-wind-power-curve-cleaning/README.md) |
+| 2026-11-30 | 变压器油温长序列预测：Informer 与 LSTM 对比 | [works/2026-11-30-informer-ett-oiltemp](./works/2026-11-30-informer-ett-oiltemp/README.md) |

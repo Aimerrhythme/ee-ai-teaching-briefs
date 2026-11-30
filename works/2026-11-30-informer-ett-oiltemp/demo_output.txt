@@ -1,0 +1,42 @@
+ETTh1: 17420 点（小时），OT 范围 -4.08~46.01 °C；训练段均值 17.13 °C、标准差 9.18 °C
+切分：训练 8640 / 验证 2976 / 测试 2976（验证、测试段各含前置 96 点作输入）
+
+=== 96 → 24：训练样本 8521，测试样本 2857 ===
+  lstm          seed=0 轮数=8 训练  23.4s  MSE=0.0703 MAE=0.2117 MAE=1.943°C
+  lstm          seed=1 轮数=8 训练  21.2s  MSE=0.0705 MAE=0.2124 MAE=1.949°C
+  lstm          seed=2 轮数=8 训练  19.9s  MSE=0.0681 MAE=0.2075 MAE=1.904°C
+  informer      seed=0 轮数=8 训练  47.5s  MSE=0.0676 MAE=0.2095 MAE=1.923°C
+  informer      seed=1 轮数=6 训练  33.3s  MSE=0.0576 MAE=0.1908 MAE=1.751°C
+  informer      seed=2 轮数=8 训练  43.4s  MSE=0.0677 MAE=0.2094 MAE=1.922°C
+  informer-full seed=0 轮数=8 训练  33.6s  MSE=0.0656 MAE=0.2065 MAE=1.895°C
+  informer-full seed=1 轮数=8 训练  32.4s  MSE=0.0515 MAE=0.1789 MAE=1.642°C
+  informer-full seed=2 轮数=8 训练  32.5s  MSE=0.0736 MAE=0.2204 MAE=2.022°C
+
+  模型                 参数量              MSE              MAE  MAE(°C)     训练耗时s
+  persist              —    0.0343           0.1394           1.279         —
+  snaive24             —    0.0458           0.1663           1.526         —
+  linear            2328    0.0276           0.1241           1.139         —
+  lstm             51992    0.0696±0.0011    0.2105±0.0022    1.932      21.5
+  informer        129985    0.0643±0.0047    0.2032±0.0088    1.865      41.4
+  informer-full   129985    0.0636±0.0091    0.2019±0.0172    1.853      32.8
+
+=== 96 → 96：训练样本 8449，测试样本 2785 ===
+  lstm          seed=0 轮数=6 训练  10.7s  MSE=0.2419 MAE=0.4243 MAE=3.893°C
+  lstm          seed=1 轮数=8 训练  14.9s  MSE=0.2225 MAE=0.4027 MAE=3.696°C
+  lstm          seed=2 轮数=5 训练  10.8s  MSE=0.2346 MAE=0.4182 MAE=3.838°C
+  informer      seed=0 轮数=5 训练  45.3s  MSE=0.1215 MAE=0.2810 MAE=2.579°C
+  informer      seed=1 轮数=5 训练  52.2s  MSE=0.1347 MAE=0.2994 MAE=2.748°C
+  informer      seed=2 轮数=5 训练  43.3s  MSE=0.1947 MAE=0.3717 MAE=3.411°C
+  informer-full seed=0 轮数=5 训练  34.6s  MSE=0.1260 MAE=0.2869 MAE=2.633°C
+  informer-full seed=1 轮数=5 训练  35.2s  MSE=0.1376 MAE=0.3026 MAE=2.777°C
+  informer-full seed=2 轮数=5 训练  82.3s  MSE=0.1889 MAE=0.3640 MAE=3.341°C
+
+  模型                 参数量              MSE              MAE  MAE(°C)     训练耗时s
+  persist              —    0.0693           0.2033           1.865         —
+  snaive24             —    0.0715           0.2105           1.932         —
+  linear            9312    0.0606           0.1820           1.670         —
+  lstm             56672    0.2330±0.0080    0.4151±0.0091    3.809      12.1
+  informer        129985    0.1503±0.0318    0.3174±0.0391    2.913      46.9
+  informer-full   129985    0.1508±0.0273    0.3178±0.0333    2.917      50.7
+
+总耗时 631 s；torch 2.15.0+cpu，CPU 线程 8
