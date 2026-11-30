@@ -93,7 +93,7 @@
 
 ## 2026-11-27 补货
 
-- [todo] informer-ett-oiltemp | 变压器油温长序列预测：Informer 与 LSTM 对比 | Transformer 模型, Informer, 油温预测, ETT
+- [doing] informer-ett-oiltemp | 变压器油温长序列预测：Informer 与 LSTM 对比 | Transformer 模型, Informer, 油温预测, ETT
   - 课堂角度：用公开 ETT（电力变压器油温与负荷）数据做「过去 96 点 → 未来 24/96 点」预测，对比 LSTM 与 Informer 的误差和训练耗时，顺带讲清「注意力机制」与变压器热老化运维的关系（两个"变压器"别混）。
   - 参考：https://arxiv.org/abs/2012.07436 · https://github.com/zhouhaoyi/ETDataset
 
