@@ -97,7 +97,7 @@
   - 课堂角度：用公开 ETT（电力变压器油温与负荷）数据做「过去 96 点 → 未来 24/96 点」预测，对比 LSTM 与 Informer 的误差和训练耗时，顺带讲清「注意力机制」与变压器热老化运维的关系（两个"变压器"别混）。
   - 参考：https://arxiv.org/abs/2012.07436 · https://github.com/zhouhaoyi/ETDataset
 
-- [todo] lstm-battery-soc | 锂电池 SOC 估计：LSTM 与库仑计数对比 | SOC, LSTM, 锂电池, 储能
+- [doing] lstm-battery-soc | 锂电池 SOC 估计：LSTM 与库仑计数对比 | SOC, LSTM, 锂电池, 储能
   - 课堂角度：用公开 LG 18650HG2 工况数据（电压、电流、温度），先做安时积分基线，再训练 LSTM 直接回归 SOC，观察初值误差与电流传感器偏置下两者谁更稳，对接电动汽车/储能 BMS 课程。
   - 参考：https://doi.org/10.1109/TIE.2017.2787586 · https://data.mendeley.com/datasets/b5mj79w5w9/2
 
