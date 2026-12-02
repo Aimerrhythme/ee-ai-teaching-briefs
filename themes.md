@@ -101,7 +101,7 @@
   - 课堂角度：用公开 LG 18650HG2 工况数据（电压、电流、温度），先做安时积分基线，再训练 LSTM 直接回归 SOC，观察初值误差与电流传感器偏置下两者谁更稳，对接电动汽车/储能 BMS 课程。
   - 参考：https://doi.org/10.1109/TIE.2017.2787586 · https://data.mendeley.com/datasets/b5mj79w5w9/2
 
-- [doing] cnn1d-cwru-bearing | 电机轴承故障 1D-CNN 分类入门 | 轴承故障, 1D-CNN, 振动, CWRU
+- [done] cnn1d-cwru-bearing | 电机轴承故障 1D-CNN 分类入门 | 轴承故障, 1D-CNN, 振动, CWRU
   - 课堂角度：在 CWRU 振动数据上对比「包络谱手工特征 + 随机森林」与「原始波形 1D-CNN」两条路线，讲清端到端学习省了什么、又丢了哪些可解释性，适合电机与拖动、设备点检实训。
   - 参考：https://engineering.case.edu/bearingdatacenter
 
