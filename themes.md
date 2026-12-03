@@ -105,7 +105,7 @@
   - 课堂角度：在 CWRU 振动数据上对比「包络谱手工特征 + 随机森林」与「原始波形 1D-CNN」两条路线，讲清端到端学习省了什么、又丢了哪些可解释性，适合电机与拖动、设备点检实训。
   - 参考：https://engineering.case.edu/bearingdatacenter
 
-- [doing] quantile-pv-probabilistic | 光伏出力概率预测：分位数回归与预测区间 | 概率预测, 分位数回归, 光伏, Pinball Loss
+- [done] quantile-pv-probabilistic | 光伏出力概率预测：分位数回归与预测区间 | 概率预测, 分位数回归, 光伏, Pinball Loss
   - 课堂角度：在点预测之外用分位数回归（线性/梯度提升）给出 10%–90% 预测区间，用 Pinball Loss 和区间覆盖率评估，帮助学生理解调度为什么需要"不确定性"而不只是一条曲线。
   - 参考：https://doi.org/10.1016/j.ijforecast.2016.02.001
 
