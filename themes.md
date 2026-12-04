@@ -109,7 +109,7 @@
   - 课堂角度：在点预测之外用分位数回归（线性/梯度提升）给出 10%–90% 预测区间，用 Pinball Loss 和区间覆盖率评估，帮助学生理解调度为什么需要"不确定性"而不只是一条曲线。
   - 参考：https://doi.org/10.1016/j.ijforecast.2016.02.001
 
-- [todo] vsb-pd-line-fault | 架空线局部放电信号检测（VSB 数据） | 局部放电, 架空线, 特征工程, LightGBM
+- [doing] vsb-pd-line-fault | 架空线局部放电信号检测（VSB 数据） | 局部放电, 架空线, 特征工程, LightGBM
   - 课堂角度：用 VSB 公开的三相架空线高频电压信号，先做去噪与峰值统计特征，再训练树模型判断是否存在局放，强调 MCC 等不平衡指标，连接高电压技术与绝缘在线监测。
   - 参考：https://www.kaggle.com/c/vsb-power-line-fault-detection
 
