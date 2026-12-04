@@ -120,3 +120,27 @@
 - [todo] sindy-dc-motor | 直流电机动态方程的数据驱动辨识（SINDy） | 系统辨识, SINDy, 直流电机, 稀疏回归
   - 课堂角度：用仿真得到的电枢电流、转速数据，让 SINDy 从候选函数库里"找回"电机微分方程，再与教材参数对照，展示机器学习也能输出可读的物理模型，而不只是黑箱。
   - 参考：https://arxiv.org/abs/2111.08481 · https://github.com/dynamicslab/pysindy
+
+- [todo] tcn-load-forecast | 短期负荷预测：TCN 与 LSTM 对比 | 时间卷积网络, TCN, 负荷预测, 因果卷积
+  - 课堂角度：用一周小时级负荷数据，对比因果膨胀卷积（TCN）与 LSTM 的精度和训练速度，借"感受野"概念讲清卷积也能做时序预测，适合在学完 LSTM 后做延伸。
+  - 参考：https://arxiv.org/abs/1803.01271 · https://github.com/locuslab/TCN
+
+- [todo] shap-xgb-load-explain | 负荷预测模型可解释性：XGBoost + SHAP | 可解释AI, SHAP, XGBoost, 特征重要性
+  - 课堂角度：先用温度、小时、星期等特征训练 XGBoost 负荷模型，再用 SHAP 图解释"为什么这一时刻负荷高"，让学生把模型结论和用电常识（空调、峰谷）对上号。
+  - 参考：https://arxiv.org/abs/1705.07874 · https://github.com/shap/shap
+
+- [todo] bo-pid-tuning | 贝叶斯优化自动整定 PID 参数 | 贝叶斯优化, 高斯过程, PID, 控制
+  - 课堂角度：以二阶电机速度环为对象，把 ITAE/超调量作为目标函数，用贝叶斯优化少量试验就找到较优 Kp/Ki/Kd，与 Z-N 经验整定对比，引出"把调参当黑箱优化"的思路。
+  - 参考：https://arxiv.org/abs/1807.02811 · https://github.com/bayesian-optimization/BayesianOptimization
+
+- [todo] ashrae-building-energy-gbm | 建筑电表能耗预测：梯度提升树实战 | 建筑能耗, LightGBM, 天气特征, Kaggle
+  - 课堂角度：借 ASHRAE Great Energy Predictor III 的电表+天气数据，练习特征合并、对数变换和梯度提升树建模，贴近楼宇节能与需求响应的实际场景。
+  - 参考：https://www.kaggle.com/c/ashrae-energy-prediction
+
+- [todo] gpr-pv-uncertainty | 光伏功率高斯过程回归与置信区间 | 高斯过程回归, 光伏, 不确定性, 核函数
+  - 课堂角度：用辐照度、温度预测光伏功率，高斯过程回归直接给出均值和 95% 置信带，直观说明"预测不只是一个数"，与分位数回归主题形成对照。
+  - 参考：https://gaussianprocess.org/gpml/ · https://scikit-learn.org/stable/modules/gaussian_process.html
+
+- [todo] pvlib-hybrid-pv-ml | 物理模型 + 机器学习的光伏出力混合预测 | pvlib, 混合建模, 残差学习, 光伏
+  - 课堂角度：先用 pvlib 计算晴空/理论出力作物理基线，再让机器学习只学习"实测减理论"的残差，对比纯数据模型，体现物理知识对小样本建模的帮助。
+  - 参考：https://github.com/pvlib/pvlib-python · https://pvlib-python.readthedocs.io/en/stable/user_guide/modeling_topics/clearsky.html
