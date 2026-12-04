@@ -31,3 +31,4 @@
 | 2026-12-01 | 锂电池 SOC 估计：LSTM 与库仑计数对比 | [works/2026-12-01-lstm-battery-soc](./works/2026-12-01-lstm-battery-soc/README.md) |
 | 2026-12-02 | 电机轴承故障 1D-CNN 分类入门：包络谱 + 随机森林 vs 原始波形 1D-CNN | [works/2026-12-02-cnn1d-cwru-bearing](./works/2026-12-02-cnn1d-cwru-bearing/README.md) |
 | 2026-12-03 | 光伏出力概率预测：分位数回归与预测区间 | [works/2026-12-03-quantile-pv-probabilistic](./works/2026-12-03-quantile-pv-probabilistic/README.md) |
+| 2026-12-04 | 架空线局部放电信号检测（VSB 数据）：峰值统计特征 + 树模型 | [works/2026-12-04-vsb-pd-line-fault](./works/2026-12-04-vsb-pd-line-fault/README.md) |
