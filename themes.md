@@ -113,7 +113,7 @@
   - 课堂角度：用 VSB 公开的三相架空线高频电压信号，先做去噪与峰值统计特征，再训练树模型判断是否存在局放，强调 MCC 等不平衡指标，连接高电压技术与绝缘在线监测。
   - 参考：https://www.kaggle.com/c/vsb-power-line-fault-detection
 
-- [doing] grid2op-rl-intro | 电网运行强化学习入门：Grid2Op 拓扑操作 | 强化学习, Grid2Op, 线路过载, 调度
+- [done] grid2op-rl-intro | 电网运行强化学习入门：Grid2Op 拓扑操作 | 强化学习, Grid2Op, 线路过载, 调度
   - 课堂角度：在 Grid2Op 小算例里让智能体通过切换线路/母线拓扑缓解过载，先跑"什么都不做"与贪心基线再看 RL 能否撑更久，帮学生直观感受调度员的"N-1 与操作"决策。
   - 参考：https://github.com/rte-france/Grid2Op
 
