@@ -117,7 +117,7 @@
   - 课堂角度：在 Grid2Op 小算例里让智能体通过切换线路/母线拓扑缓解过载，先跑"什么都不做"与贪心基线再看 RL 能否撑更久，帮学生直观感受调度员的"N-1 与操作"决策。
   - 参考：https://github.com/rte-france/Grid2Op
 
-- [doing] sindy-dc-motor | 直流电机动态方程的数据驱动辨识（SINDy） | 系统辨识, SINDy, 直流电机, 稀疏回归
+- [done] sindy-dc-motor | 直流电机动态方程的数据驱动辨识（SINDy） | 系统辨识, SINDy, 直流电机, 稀疏回归
   - 课堂角度：用仿真得到的电枢电流、转速数据，让 SINDy 从候选函数库里"找回"电机微分方程，再与教材参数对照，展示机器学习也能输出可读的物理模型，而不只是黑箱。
   - 参考：https://arxiv.org/abs/2111.08481 · https://github.com/dynamicslab/pysindy
 
