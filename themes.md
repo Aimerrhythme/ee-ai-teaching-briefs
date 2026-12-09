@@ -121,7 +121,7 @@
   - 课堂角度：用仿真得到的电枢电流、转速数据，让 SINDy 从候选函数库里"找回"电机微分方程，再与教材参数对照，展示机器学习也能输出可读的物理模型，而不只是黑箱。
   - 参考：https://arxiv.org/abs/2111.08481 · https://github.com/dynamicslab/pysindy
 
-- [todo] tcn-load-forecast | 短期负荷预测：TCN 与 LSTM 对比 | 时间卷积网络, TCN, 负荷预测, 因果卷积
+- [doing] tcn-load-forecast | 短期负荷预测：TCN 与 LSTM 对比 | 时间卷积网络, TCN, 负荷预测, 因果卷积
   - 课堂角度：用一周小时级负荷数据，对比因果膨胀卷积（TCN）与 LSTM 的精度和训练速度，借"感受野"概念讲清卷积也能做时序预测，适合在学完 LSTM 后做延伸。
   - 参考：https://arxiv.org/abs/1803.01271 · https://github.com/locuslab/TCN
 
