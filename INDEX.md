@@ -34,3 +34,4 @@
 | 2026-12-04 | 架空线局部放电信号检测（VSB 数据）：峰值统计特征 + 树模型 | [works/2026-12-04-vsb-pd-line-fault](./works/2026-12-04-vsb-pd-line-fault/README.md) |
 | 2026-12-07 | 电网运行强化学习入门：Grid2Op 拓扑操作（贪心模拟 vs 表格 Q 学习） | [works/2026-12-07-grid2op-rl-intro](./works/2026-12-07-grid2op-rl-intro/README.md) |
 | 2026-12-08 | 直流电机动态方程的数据驱动辨识（SINDy）：稀疏回归找回电机方程 | [works/2026-12-08-sindy-dc-motor](./works/2026-12-08-sindy-dc-motor/README.md) |
+| 2026-12-09 | 短期负荷预测：TCN 与 LSTM 对比（因果膨胀卷积、感受野与季节性朴素基线） | [works/2026-12-09-tcn-load-forecast](./works/2026-12-09-tcn-load-forecast/README.md) |
