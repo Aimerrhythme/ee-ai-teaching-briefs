@@ -125,7 +125,7 @@
   - 课堂角度：用一周小时级负荷数据，对比因果膨胀卷积（TCN）与 LSTM 的精度和训练速度，借"感受野"概念讲清卷积也能做时序预测，适合在学完 LSTM 后做延伸。
   - 参考：https://arxiv.org/abs/1803.01271 · https://github.com/locuslab/TCN
 
-- [todo] shap-xgb-load-explain | 负荷预测模型可解释性：XGBoost + SHAP | 可解释AI, SHAP, XGBoost, 特征重要性
+- [doing] shap-xgb-load-explain | 负荷预测模型可解释性：XGBoost + SHAP | 可解释AI, SHAP, XGBoost, 特征重要性
   - 课堂角度：先用温度、小时、星期等特征训练 XGBoost 负荷模型，再用 SHAP 图解释"为什么这一时刻负荷高"，让学生把模型结论和用电常识（空调、峰谷）对上号。
   - 参考：https://arxiv.org/abs/1705.07874 · https://github.com/shap/shap
 
