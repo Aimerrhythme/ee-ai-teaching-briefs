@@ -35,3 +35,4 @@
 | 2026-12-07 | 电网运行强化学习入门：Grid2Op 拓扑操作（贪心模拟 vs 表格 Q 学习） | [works/2026-12-07-grid2op-rl-intro](./works/2026-12-07-grid2op-rl-intro/README.md) |
 | 2026-12-08 | 直流电机动态方程的数据驱动辨识（SINDy）：稀疏回归找回电机方程 | [works/2026-12-08-sindy-dc-motor](./works/2026-12-08-sindy-dc-motor/README.md) |
 | 2026-12-09 | 短期负荷预测：TCN 与 LSTM 对比（因果膨胀卷积、感受野与季节性朴素基线） | [works/2026-12-09-tcn-load-forecast](./works/2026-12-09-tcn-load-forecast/README.md) |
+| 2026-12-10 | 负荷预测模型可解释性：XGBoost + SHAP（SHAP vs gain 重要性、相关特征分摊、温度依赖曲线、单点拆解） | [works/2026-12-10-shap-xgb-load-explain](./works/2026-12-10-shap-xgb-load-explain/README.md) |
