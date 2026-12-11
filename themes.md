@@ -144,3 +144,29 @@
 - [todo] pvlib-hybrid-pv-ml | 物理模型 + 机器学习的光伏出力混合预测 | pvlib, 混合建模, 残差学习, 光伏
   - 课堂角度：先用 pvlib 计算晴空/理论出力作物理基线，再让机器学习只学习"实测减理论"的残差，对比纯数据模型，体现物理知识对小样本建模的帮助。
   - 参考：https://github.com/pvlib/pvlib-python · https://pvlib-python.readthedocs.io/en/stable/user_guide/modeling_topics/clearsky.html
+
+## 2026-12-11 补货
+
+- [todo] mcsa-brb-induction | 感应电机断条故障：定子电流特征分析（MCSA） | MCSA, 断条故障, 感应电机, 频谱
+  - 课堂角度：用 LIAS 公开的 1.1 kW 感应电机健康/1 根/2 根断条定子电流数据，先画电流频谱找 (1±2s)f 边频分量，再用边频幅值等特征训练浅层分类器，与已有的振动轴承故障主题对照，说明"只测电流也能做电机状态监测"。
+  - 参考：https://github.com/lias-laboratory/mcsa-dc · https://doi.org/10.3390/s22239494
+
+- [todo] tsa-39bus-ml-classification | 暂态稳定评估：39 节点仿真特征 + 机器学习分类 | 暂态稳定, 39 节点, 分类, 功角
+  - 课堂角度：用公开的 IEEE 39 节点 9360 组机电暂态仿真特征表，训练决策树/随机森林判断故障后系统稳定或不稳定，对照时域仿真的功角曲线，帮专升本学生把"暂态稳定判据"和"数据驱动快速判别"联系起来。
+  - 参考：https://zenodo.org/records/7350829
+
+- [todo] arc-fault-iaed-detection | 低压串联电弧故障检测：电流波形分类 | 电弧故障, AFDD, 电流波形, 电气安全
+  - 课堂角度：用 IAED 公开的家用电器电压/电流波形及燃弧时段标注，切出正常与燃弧片段，比较时频统计特征加分类器的检出效果，引出电弧故障保护电器（AFDD）与电气火灾预防。
+  - 参考：https://github.com/inteverdata/IAED · https://ieee-dataport.org/documents/intever-public-database-arcing-event-detection-iaed
+
+- [todo] steel-load-type-classification | 工业企业负荷类型分类：轻载/中载/最大负荷 | 工业负荷, 分类, 功率因数, 无功
+  - 课堂角度：用 UCI 韩国小型钢厂 15 min 用电数据（有功、无功、功率因数、时段），训练分类器判别轻载/中载/最大负荷，顺带复习功率因数与无功的含义，贴近工业企业用电管理与需求侧响应。
+  - 参考：https://archive.ics.uci.edu/dataset/851/steel%2Bindustry%2Benergy%2Bconsumption
+
+- [todo] care-wind-scada-anomaly | 风电机组 SCADA 早期故障检测：正常行为模型与异常评分 | SCADA, 异常检测, 预测性维护, 自编码器
+  - 课堂角度：用 CARE to Compare 公开的 3 个风场 36 台机组 SCADA 数据，只用正常运行段训练"正常行为模型"（如自编码器），用重构误差提前发现故障，并用 CARE 评分同时看检出率与误报，连接风电运维的预测性维护。
+  - 参考：https://arxiv.org/abs/2404.10320 · https://zenodo.org/records/15846963 · https://github.com/aefdi/EnergyFaultDetector
+
+- [todo] pv-dust-image-classification | 光伏组件表面积灰图像分类与清洗决策 | 光伏, 积灰, 图像分类, 运维
+  - 课堂角度：用公开光伏板图像区分清洁与积灰，讲清图像分类的准确率/召回如何转成"要不要清洗"的运维决策；与已有 EL 隐裂分类主题区分：一个看表面污秽，一个看内部缺陷。
+  - 参考：https://www.kaggle.com/datasets/safwanshamsir99/solar-photovoltaics-panell-for-dust-dectection
