@@ -36,3 +36,4 @@
 | 2026-12-08 | 直流电机动态方程的数据驱动辨识（SINDy）：稀疏回归找回电机方程 | [works/2026-12-08-sindy-dc-motor](./works/2026-12-08-sindy-dc-motor/README.md) |
 | 2026-12-09 | 短期负荷预测：TCN 与 LSTM 对比（因果膨胀卷积、感受野与季节性朴素基线） | [works/2026-12-09-tcn-load-forecast](./works/2026-12-09-tcn-load-forecast/README.md) |
 | 2026-12-10 | 负荷预测模型可解释性：XGBoost + SHAP（SHAP vs gain 重要性、相关特征分摊、温度依赖曲线、单点拆解） | [works/2026-12-10-shap-xgb-load-explain](./works/2026-12-10-shap-xgb-load-explain/README.md) |
+| 2026-12-11 | 贝叶斯优化自动整定 PID 参数：直流电机速度环（Z-N 临界比例度 vs 随机搜索 vs GP 贝叶斯优化） | [works/2026-12-11-bo-pid-tuning](./works/2026-12-11-bo-pid-tuning/README.md) |

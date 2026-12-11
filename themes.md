@@ -129,7 +129,7 @@
   - 课堂角度：先用温度、小时、星期等特征训练 XGBoost 负荷模型，再用 SHAP 图解释"为什么这一时刻负荷高"，让学生把模型结论和用电常识（空调、峰谷）对上号。
   - 参考：https://arxiv.org/abs/1705.07874 · https://github.com/shap/shap
 
-- [doing] bo-pid-tuning | 贝叶斯优化自动整定 PID 参数 | 贝叶斯优化, 高斯过程, PID, 控制
+- [done] bo-pid-tuning | 贝叶斯优化自动整定 PID 参数 | 贝叶斯优化, 高斯过程, PID, 控制
   - 课堂角度：以二阶电机速度环为对象，把 ITAE/超调量作为目标函数，用贝叶斯优化少量试验就找到较优 Kp/Ki/Kd，与 Z-N 经验整定对比，引出"把调参当黑箱优化"的思路。
   - 参考：https://arxiv.org/abs/1807.02811 · https://github.com/bayesian-optimization/BayesianOptimization
 
