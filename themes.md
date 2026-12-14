@@ -133,7 +133,7 @@
   - 课堂角度：以二阶电机速度环为对象，把 ITAE/超调量作为目标函数，用贝叶斯优化少量试验就找到较优 Kp/Ki/Kd，与 Z-N 经验整定对比，引出"把调参当黑箱优化"的思路。
   - 参考：https://arxiv.org/abs/1807.02811 · https://github.com/bayesian-optimization/BayesianOptimization
 
-- [todo] ashrae-building-energy-gbm | 建筑电表能耗预测：梯度提升树实战 | 建筑能耗, LightGBM, 天气特征, Kaggle
+- [doing] ashrae-building-energy-gbm | 建筑电表能耗预测：梯度提升树实战 | 建筑能耗, LightGBM, 天气特征, Kaggle
   - 课堂角度：借 ASHRAE Great Energy Predictor III 的电表+天气数据，练习特征合并、对数变换和梯度提升树建模，贴近楼宇节能与需求响应的实际场景。
   - 参考：https://www.kaggle.com/c/ashrae-energy-prediction
 
