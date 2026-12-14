@@ -37,3 +37,4 @@
 | 2026-12-09 | 短期负荷预测：TCN 与 LSTM 对比（因果膨胀卷积、感受野与季节性朴素基线） | [works/2026-12-09-tcn-load-forecast](./works/2026-12-09-tcn-load-forecast/README.md) |
 | 2026-12-10 | 负荷预测模型可解释性：XGBoost + SHAP（SHAP vs gain 重要性、相关特征分摊、温度依赖曲线、单点拆解） | [works/2026-12-10-shap-xgb-load-explain](./works/2026-12-10-shap-xgb-load-explain/README.md) |
 | 2026-12-11 | 贝叶斯优化自动整定 PID 参数：直流电机速度环（Z-N 临界比例度 vs 随机搜索 vs GP 贝叶斯优化） | [works/2026-12-11-bo-pid-tuning](./works/2026-12-11-bo-pid-tuning/README.md) |
+| 2026-12-14 | 建筑电表能耗预测：梯度提升树实战（仿 ASHRAE GEPIII 三表合并、log1p 目标、0 读数清洗、时区对齐、M&V 反事实基线） | [works/2026-12-14-ashrae-building-energy-gbm](./works/2026-12-14-ashrae-building-energy-gbm/README.md) |

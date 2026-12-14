@@ -1,0 +1,65 @@
+Python 3.13.5 | numpy 2.5.5 | pandas 3.1.2 | lightgbm 4.7.0 | sklearn 1.10.0
+建筑 60 栋（3 个站点 × 20），用途分布 {'Education': 24, 'Office': 20, 'Lodging': 9, 'Healthcare': 7}
+面积 square_feet：中位数 105528，最小 10632，最大 1143869
+电表记录 1051200 条（训练 2025 年 525600 条，测试 2026 年 525600 条）
+训练年注入 0 读数：10 栋，共 19464 条；测试年改造楼 6 栋（2026-07-01 起真实 -15%）
+
+特征表构建 1.0 s；特征 14 个：['building_id_c', 'site_id', 'primary_use', 'log_sqft', 'year_built', 'hour', 'dow', 'month', 'is_holiday', 'air_temperature', 'dew_temperature', 'cloud_coverage', 'temp_roll24', 'temp_lag3']
+训练：原始 525600 条 → 清洗（剔除 0 读数）后 506136 条；测试 499104 条（不含改造楼 7 月后）
+
+[结果 1] 基线 vs LightGBM（log1p 目标、已清洗、时区已对齐）
+基线：楼×星期×小时 平均曲线                    RMSLE 0.1633 | 楼级 CV(RMSE) 中位数  17.8% | 楼级 |NMBE| 中位数  1.2%
+LightGBM 全特征                       RMSLE 0.0900 | 楼级 CV(RMSE) 中位数   7.2% | 楼级 |NMBE| 中位数  0.4% | 训练 6.7 s
+LightGBM 去掉气象特征                    RMSLE 0.1259 | 楼级 CV(RMSE) 中位数  15.0% | 楼级 |NMBE| 中位数  1.1% | 训练 5.1 s
+   全特征模型 楼级 CV(RMSE) 中位数（按用途）：Education 15.6%，Healthcare 6.2%，Lodging 6.3%，Office 7.0%
+LightGBM 全特征 + 校历假期标记              RMSLE 0.0606 | 楼级 CV(RMSE) 中位数   7.1% | 楼级 |NMBE| 中位数  0.2% | 训练 6.9 s
+   Education 楼 CV(RMSE) 中位数：无校历 15.6% → 有校历 7.1%
+
+[结果 2] 目标变换：原始 kWh + L2 vs log1p（竞赛指标 RMSLE）
+LightGBM 原始 kWh 目标                 RMSLE 0.1135 | 楼级 CV(RMSE) 中位数   7.9% | 楼级 |NMBE| 中位数  0.4% | 训练 5.6 s
+   log1p 目标   最小 1/4 楼 CV(RMSE) 中位数  14.3% | 最大 1/4 楼   7.4%
+   原始目标       最小 1/4 楼 CV(RMSE) 中位数  15.5% | 最大 1/4 楼   7.2%
+   （最小 1/4 的 15 栋楼中 Education 占 8 栋）
+   最大楼 / 最小楼 平均读数之比 ≈ 101 倍
+
+[结果 3] 数据清洗：训练集里的 0 读数段
+LightGBM 不清洗（保留 0 读数）              RMSLE 0.6964 | 楼级 CV(RMSE) 中位数  11.4% | 楼级 |NMBE| 中位数  0.6% | 训练 5.8 s
+   清洗   有 0 读数的 10 栋楼：NMBE 中位数  +0.4%（正 = 预测偏低）；其余楼  +0.2%
+   不清洗  有 0 读数的 10 栋楼：NMBE 中位数 +25.0%（正 = 预测偏低）；其余楼  +0.3%
+
+[结果 4] 时区：气象 UTC 与电表当地时间直接按字面合并
+LightGBM 时区未对齐                     RMSLE 0.0908 | 楼级 CV(RMSE) 中位数   7.3% | 楼级 |NMBE| 中位数  0.5% | 训练 7.0 s
+   site 0（UTC+8，热带湿润）CV(RMSE) 中位数：对齐  10.6% vs 未对齐  10.7%
+   site 1（UTC+0，温带）CV(RMSE) 中位数：对齐   7.1% vs 未对齐   7.2%
+   site 2（UTC-5，寒冷）CV(RMSE) 中位数：对齐   7.0% vs 未对齐   7.1%
+   site 0：电量与'字面合并的气温'互相关峰值滞后 +8 h；与当地气温 +0 h
+   site 1：电量与'字面合并的气温'互相关峰值滞后 -1 h；与当地气温 -1 h
+   site 2：电量与'字面合并的气温'互相关峰值滞后 -6 h；与当地气温 -1 h
+
+[结果 5] LightGBM 全特征模型 gain 重要性（占比）
+   building_id_c     64.1%
+   log_sqft          23.1%
+   hour               6.7%
+   dow                2.5%
+   primary_use        0.8%
+   air_temperature    0.7%
+   year_built         0.5%
+   temp_lag3          0.4%
+   site_id            0.4%
+   is_holiday         0.3%
+   temp_roll24        0.3%
+   month              0.2%
+   cloud_coverage     0.0%
+   dew_temperature    0.0%
+
+[结果 6] M&V：用改造前模型当'反事实基线'，估算 6 栋楼 2026-07-01 起的节电率（真实 15%）
+   楼 34（Office     site 1）估算节电  14.6%  （按脚本保存的「未改造读数」核算  15.0%）
+   楼  2（Education  site 0）估算节电  15.9%  （按脚本保存的「未改造读数」核算  15.0%）
+   楼  1（Office     site 0）估算节电  15.1%  （按脚本保存的「未改造读数」核算  15.0%）
+   楼 20（Office     site 1）估算节电  14.7%  （按脚本保存的「未改造读数」核算  15.0%）
+   楼 31（Office     site 1）估算节电  14.8%  （按脚本保存的「未改造读数」核算  15.0%）
+   楼  0（Education  site 0）估算节电  16.3%  （按脚本保存的「未改造读数」核算  15.0%）
+   6 栋合计估算节电 15.4%；单楼估算范围 14.6% ~ 16.3%
+   对照：同 6 栋 2026 上半年（未改造）'预测-实测'偏差 -0.0%  ← 模型自身偏差，估算节电时要扣掉/报告不确定度
+
+图已保存：fig_week_profile.png, fig_mv_savings.png；总用时 55.7 s
