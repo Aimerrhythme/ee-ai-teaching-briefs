@@ -137,7 +137,7 @@
   - 课堂角度：借 ASHRAE Great Energy Predictor III 的电表+天气数据，练习特征合并、对数变换和梯度提升树建模，贴近楼宇节能与需求响应的实际场景。
   - 参考：https://www.kaggle.com/c/ashrae-energy-prediction
 
-- [todo] gpr-pv-uncertainty | 光伏功率高斯过程回归与置信区间 | 高斯过程回归, 光伏, 不确定性, 核函数
+- [doing] gpr-pv-uncertainty | 光伏功率高斯过程回归与置信区间 | 高斯过程回归, 光伏, 不确定性, 核函数
   - 课堂角度：用辐照度、温度预测光伏功率，高斯过程回归直接给出均值和 95% 置信带，直观说明"预测不只是一个数"，与分位数回归主题形成对照。
   - 参考：https://gaussianprocess.org/gpml/ · https://scikit-learn.org/stable/modules/gaussian_process.html
 
