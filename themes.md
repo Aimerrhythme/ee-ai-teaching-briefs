@@ -141,7 +141,7 @@
   - 课堂角度：用辐照度、温度预测光伏功率，高斯过程回归直接给出均值和 95% 置信带，直观说明"预测不只是一个数"，与分位数回归主题形成对照。
   - 参考：https://gaussianprocess.org/gpml/ · https://scikit-learn.org/stable/modules/gaussian_process.html
 
-- [todo] pvlib-hybrid-pv-ml | 物理模型 + 机器学习的光伏出力混合预测 | pvlib, 混合建模, 残差学习, 光伏
+- [doing] pvlib-hybrid-pv-ml | 物理模型 + 机器学习的光伏出力混合预测 | pvlib, 混合建模, 残差学习, 光伏
   - 课堂角度：先用 pvlib 计算晴空/理论出力作物理基线，再让机器学习只学习"实测减理论"的残差，对比纯数据模型，体现物理知识对小样本建模的帮助。
   - 参考：https://github.com/pvlib/pvlib-python · https://pvlib-python.readthedocs.io/en/stable/user_guide/modeling_topics/clearsky.html
 
