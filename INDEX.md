@@ -40,3 +40,4 @@
 | 2026-12-14 | 建筑电表能耗预测：梯度提升树实战（仿 ASHRAE GEPIII 三表合并、log1p 目标、0 读数清洗、时区对齐、M&V 反事实基线） | [works/2026-12-14-ashrae-building-energy-gbm](./works/2026-12-14-ashrae-building-energy-gbm/README.md) |
 | 2026-12-15 | 光伏功率高斯过程回归与置信区间（三种核对比、同方差噪声在多云天覆盖不足与两阶段误差方差模型、小样本过度自信、外推、物理边界） | [works/2026-12-15-gpr-pv-uncertainty](./works/2026-12-15-gpr-pv-uncertainty/README.md) |
 | 2026-12-16 | 物理模型 + 机器学习的光伏出力混合预测（pvlib 物理基线、残差学习 vs 纯数据 GBM、7/30/180 天小样本、线性校准强基线、跨季节外推） | [works/2026-12-16-pvlib-hybrid-pv-ml](./works/2026-12-16-pvlib-hybrid-pv-ml/README.md) |
+| 2026-12-17 | 感应电机断条故障：定子电流特征分析 MCSA（(1±2s)f 边频、轻载可观测性、记录长度与加窗、负载内插/外推下阈值规则 vs 浅层分类器、负载振荡假边频） | [works/2026-12-17-mcsa-brb-induction](./works/2026-12-17-mcsa-brb-induction/README.md) |
