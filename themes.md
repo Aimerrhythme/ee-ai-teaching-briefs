@@ -147,7 +147,7 @@
 
 ## 2026-12-11 补货
 
-- [todo] mcsa-brb-induction | 感应电机断条故障：定子电流特征分析（MCSA） | MCSA, 断条故障, 感应电机, 频谱
+- [doing] mcsa-brb-induction | 感应电机断条故障：定子电流特征分析（MCSA） | MCSA, 断条故障, 感应电机, 频谱
   - 课堂角度：用 LIAS 公开的 1.1 kW 感应电机健康/1 根/2 根断条定子电流数据，先画电流频谱找 (1±2s)f 边频分量，再用边频幅值等特征训练浅层分类器，与已有的振动轴承故障主题对照，说明"只测电流也能做电机状态监测"。
   - 参考：https://github.com/lias-laboratory/mcsa-dc · https://doi.org/10.3390/s22239494
 
