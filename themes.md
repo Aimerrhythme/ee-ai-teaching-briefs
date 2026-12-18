@@ -170,3 +170,28 @@
 - [todo] pv-dust-image-classification | 光伏组件表面积灰图像分类与清洗决策 | 光伏, 积灰, 图像分类, 运维
   - 课堂角度：用公开光伏板图像区分清洁与积灰，讲清图像分类的准确率/召回如何转成"要不要清洗"的运维决策；与已有 EL 隐裂分类主题区分：一个看表面污秽，一个看内部缺陷。
   - 参考：https://www.kaggle.com/datasets/safwanshamsir99/solar-photovoltaics-panell-for-dust-dectection
+## 2026-12-18 补货
+
+- [todo] pv-ir-thermal-fault | 光伏组件红外热成像故障分类：热斑、二极管与遮挡识别 | 光伏, 红外热成像, 热斑, 图像分类
+  - 课堂角度：用 Raptor Maps 公开的 2 万张光伏红外图像（含热斑、旁路二极管故障、阴影、开路等 12 类），演示无人机巡检热图的轻量 CNN 多分类；与已有的 EL 隐裂和可见光积灰主题对照，帮学生分清不同检测手段适合查什么故障。
+  - 参考：https://github.com/RaptorMaps/InfraredSolarModules · https://ai4earthscience.github.io/iclr-2020-workshop/papers/ai4earth22.pdf
+
+- [todo] pmsm-rotor-temp-estimation | 永磁同步电机转子温度软测量：时序回归入门 | PMSM, 永磁同步电机, 温度预测, 软测量
+  - 课堂角度：转子高速旋转很难直接贴传感器测温，用帕德博恩大学公开台架数据，以定子电流、电压、转速与冷却液温度为输入，用线性回归/简单时序网络估计永磁体与定子绕组温度，帮学生理解电机热管理里的「虚拟传感器（软测量）」思路。
+  - 参考：https://github.com/upb-lea/deep-pmsm
+
+- [todo] magnet-core-loss-ml | 电力电子磁芯损耗建模：非正弦 PWM 激励下的神经网络代理 | 电力电子, 磁芯损耗, PWM, Steinmetz
+  - 课堂角度：开关电源里的电感与高频变压器常工作在三角波/梯形波等非正弦激励下，经典 Steinmetz 公式误差变大；借普林斯顿 MagNet 公开磁芯实测数据，对比公式估算与小型神经网络预测，把《电力电子技术》里的磁性元件损耗讲活。
+  - 参考：https://github.com/PrincetonUniversity/magnet · https://mag-net.princeton.edu/
+
+- [todo] citylearn-demand-response | 社区建筑微网需求响应：CityLearn 削峰填谷入门 | 需求响应, 削峰填谷, 社区微网, 强化学习
+  - 课堂角度：用开源 CityLearn 仿真环境把光伏、储能与多栋建筑的冷热电负荷放在同一社区里，先跑基于规则的峰谷充放电基线，再对比强化学习策略在降峰谷差与降电费上的效果，适合专升本讲清「需求侧响应」的工程目标。
+  - 参考：https://github.com/citylearn-project/CityLearn · https://www.citylearn.net/
+
+- [todo] battery-rul-early-cycle | 锂电池循环寿命早期预测：前 100 周充放电特征工程 | 锂电池, RUL, 特征工程, 弹性网
+  - 课堂角度：不靠复杂深度网络，用 MIT-Stanford 公开快充老化数据，只取前 100 次循环中放电电压—容量曲线差值 ΔQ(V) 的方差等物理特征，配 Ridge/ElasticNet 线性模型预测电池总循环寿命，向学生展示「懂电气物理的特征工程」为何能以简胜繁。
+  - 参考：https://doi.org/10.1038/s41560-019-0356-8 · https://github.com/rdbraatz/data-driven-prediction-of-battery-cycle-life-before-capacity-degradation
+
+- [todo] lv-smart-meter-phase-id | 低压配电网户变相位辨识：基于智能电表电压时序的聚类 | 低压配网, 相位辨识, 智能电表, 聚类
+  - 课堂角度：现场低压台区常出现单相用户 A/B/C 相接错或档案不准，导致三相不平衡；利用同一相用户电压波动高度相关的物理规律，对智能电表电压曲线算相关性并做聚类，让学生看到无监督学习如何解决配电运维的真实痛点。
+  - 参考：https://github.com/AlexanderHoogsteyn/PhaseIdentification · https://arxiv.org/abs/2204.06372
