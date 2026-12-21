@@ -155,7 +155,7 @@
   - 课堂角度：用公开的 IEEE 39 节点 9360 组机电暂态仿真特征表，训练决策树/随机森林判断故障后系统稳定或不稳定，对照时域仿真的功角曲线，帮专升本学生把"暂态稳定判据"和"数据驱动快速判别"联系起来。
   - 参考：https://zenodo.org/records/7350829
 
-- [todo] arc-fault-iaed-detection | 低压串联电弧故障检测：电流波形分类 | 电弧故障, AFDD, 电流波形, 电气安全
+- [doing] arc-fault-iaed-detection | 低压串联电弧故障检测：电流波形分类 | 电弧故障, AFDD, 电流波形, 电气安全
   - 课堂角度：用 IAED 公开的家用电器电压/电流波形及燃弧时段标注，切出正常与燃弧片段，比较时频统计特征加分类器的检出效果，引出电弧故障保护电器（AFDD）与电气火灾预防。
   - 参考：https://github.com/inteverdata/IAED · https://ieee-dataport.org/documents/intever-public-database-arcing-event-detection-iaed
 
