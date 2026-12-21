@@ -42,3 +42,4 @@
 | 2026-12-16 | 物理模型 + 机器学习的光伏出力混合预测（pvlib 物理基线、残差学习 vs 纯数据 GBM、7/30/180 天小样本、线性校准强基线、跨季节外推） | [works/2026-12-16-pvlib-hybrid-pv-ml](./works/2026-12-16-pvlib-hybrid-pv-ml/README.md) |
 | 2026-12-17 | 感应电机断条故障：定子电流特征分析 MCSA（(1±2s)f 边频、轻载可观测性、记录长度与加窗、负载内插/外推下阈值规则 vs 浅层分类器、负载振荡假边频） | [works/2026-12-17-mcsa-brb-induction](./works/2026-12-17-mcsa-brb-induction/README.md) |
 | 2026-12-18 | 暂态稳定评估：39 节点仿真特征 + 机器学习分类（10 机摇摆方程、CCT 随负荷收缩、代价敏感阈值降漏报、窗口消融与重负荷/未见故障点泛化） | [works/2026-12-18-tsa-39bus-ml-classification](./works/2026-12-18-tsa-39bus-ml-classification/README.md) |
+| 2026-12-21 | 低压串联电弧故障检测：电流波形分类（IAED 实测 10 kHz 电流、平肩/高频/间谐波等时频特征、随机切分下准确率误导与阈值权衡、留一电器跨负载泛化、连续确认降误报） | [works/2026-12-21-arc-fault-iaed-detection](./works/2026-12-21-arc-fault-iaed-detection/README.md) |
