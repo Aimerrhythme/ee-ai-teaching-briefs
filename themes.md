@@ -159,7 +159,7 @@
   - 课堂角度：用 IAED 公开的家用电器电压/电流波形及燃弧时段标注，切出正常与燃弧片段，比较时频统计特征加分类器的检出效果，引出电弧故障保护电器（AFDD）与电气火灾预防。
   - 参考：https://github.com/inteverdata/IAED · https://ieee-dataport.org/documents/intever-public-database-arcing-event-detection-iaed
 
-- [doing] steel-load-type-classification | 工业企业负荷类型分类：轻载/中载/最大负荷 | 工业负荷, 分类, 功率因数, 无功
+- [done] steel-load-type-classification | 工业企业负荷类型分类：轻载/中载/最大负荷 | 工业负荷, 分类, 功率因数, 无功
   - 课堂角度：用 UCI 韩国小型钢厂 15 min 用电数据（有功、无功、功率因数、时段），训练分类器判别轻载/中载/最大负荷，顺带复习功率因数与无功的含义，贴近工业企业用电管理与需求侧响应。
   - 参考：https://archive.ics.uci.edu/dataset/851/steel%2Bindustry%2Benergy%2Bconsumption
 
