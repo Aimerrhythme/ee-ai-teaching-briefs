@@ -163,7 +163,7 @@
   - 课堂角度：用 UCI 韩国小型钢厂 15 min 用电数据（有功、无功、功率因数、时段），训练分类器判别轻载/中载/最大负荷，顺带复习功率因数与无功的含义，贴近工业企业用电管理与需求侧响应。
   - 参考：https://archive.ics.uci.edu/dataset/851/steel%2Bindustry%2Benergy%2Bconsumption
 
-- [todo] care-wind-scada-anomaly | 风电机组 SCADA 早期故障检测：正常行为模型与异常评分 | SCADA, 异常检测, 预测性维护, 自编码器
+- [doing] care-wind-scada-anomaly | 风电机组 SCADA 早期故障检测：正常行为模型与异常评分 | SCADA, 异常检测, 预测性维护, 自编码器
   - 课堂角度：用 CARE to Compare 公开的 3 个风场 36 台机组 SCADA 数据，只用正常运行段训练"正常行为模型"（如自编码器），用重构误差提前发现故障，并用 CARE 评分同时看检出率与误报，连接风电运维的预测性维护。
   - 参考：https://arxiv.org/abs/2404.10320 · https://zenodo.org/records/15846963 · https://github.com/aefdi/EnergyFaultDetector
 
