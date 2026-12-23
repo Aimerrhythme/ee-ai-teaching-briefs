@@ -1,0 +1,35 @@
+=== Wind Turbine SCADA NBM & CARE Score Demo ===
+Train normal points: 12761 / 12960 (full-season, status filtered)
+Calib normal points: 2912 / 3024 (disjoint chronological block)
+Test suite: 20 events x 2016 steps (10 anomaly, 10 normal incl. 3 hot-summer high-wind)
+Thresholds (q=0.995): PCA_RMSE=0.257, AE_RMSE=0.190, AE_Maha=9.632
+
+=== Table 1: Method Comparison (Criticality t_c = 72, i.e., 12 h) ===
+Method                       |   CARE |    Cov |    Acc |    Rel |  Early | TP/10 | FP/10
+-----------------------------------------------------------------------------------------
+Static Threshold             |  0.380 |  0.211 |  0.746 |  0.167 |  0.030 |  1/10 |  4/10
+PCA + RMSE (q=0.995)         |  0.630 |  0.336 |  0.974 |  0.769 |  0.097 |  4/10 |  0/10
+AE + RMSE (q=0.995)          |  0.775 |  0.676 |  0.957 |  0.921 |  0.363 |  7/10 |  0/10
+AE + Mahalanobis (q=0.995)   |  0.669 |  0.498 |  0.952 |  0.735 |  0.209 |  5/10 |  1/10
+
+=== Table 2: Calibration Quantile Sweep (AE + Mahalanobis, t_c = 72) ===
+Quantile (1-a)  |    Thr |   CARE |    Cov |    Acc |    Rel |  Early | TP | FP
+----------------------------------------------------------------------------
+0.950           |   5.14 |  0.743 |  0.760 |  0.830 |  0.761 |  0.537 |  7 |  2
+0.980           |   6.12 |  0.730 |  0.704 |  0.878 |  0.761 |  0.432 |  7 |  2
+0.990           |   7.50 |  0.722 |  0.620 |  0.921 |  0.833 |  0.313 |  7 |  1
+0.995           |   9.63 |  0.669 |  0.498 |  0.952 |  0.735 |  0.209 |  5 |  1
+0.999           |  13.30 |  0.615 |  0.302 |  0.969 |  0.682 |  0.152 |  3 |  0
+
+=== Table 3: Criticality Counter Effect (AE + Mahalanobis, q=0.995) ===
+t_c=  1 ( 0.2 h) -> CARE=0.633, Rel=0.556, TP=10/10, FP=10/10
+t_c= 18 ( 3.0 h) -> CARE=0.674, Rel=0.761, TP=7/10, FP=2/10
+t_c= 36 ( 6.0 h) -> CARE=0.674, Rel=0.761, TP=7/10, FP=2/10
+t_c= 72 (12.0 h) -> CARE=0.669, Rel=0.735, TP=5/10, FP=1/10
+t_c=144 (24.0 h) -> CARE=0.659, Rel=0.682, TP=3/10, FP=0/10
+
+=== Table 4: Seasonal Coverage Ablation (AE + RMSE, q=0.995, t_c = 72) ===
+Full-season train (5/17/29 C) : CARE=0.775, Acc=0.957, TP=7/10, FP=0/10
+Missing summer (5/17 C only)  : CARE=0.535, Acc=0.699, TP=6/10, FP=3/10
+
+Saved figures: fig_nbm_timeseries.png, fig_care_tradeoff.png

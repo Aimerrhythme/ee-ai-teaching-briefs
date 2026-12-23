@@ -44,3 +44,4 @@
 | 2026-12-18 | 暂态稳定评估：39 节点仿真特征 + 机器学习分类（10 机摇摆方程、CCT 随负荷收缩、代价敏感阈值降漏报、窗口消融与重负荷/未见故障点泛化） | [works/2026-12-18-tsa-39bus-ml-classification](./works/2026-12-18-tsa-39bus-ml-classification/README.md) |
 | 2026-12-21 | 低压串联电弧故障检测：电流波形分类（IAED 实测 10 kHz 电流、平肩/高频/间谐波等时频特征、随机切分下准确率误导与阈值权衡、留一电器跨负载泛化、连续确认降误报） | [works/2026-12-21-arc-fault-iaed-detection](./works/2026-12-21-arc-fault-iaed-detection/README.md) |
 | 2026-12-22 | 工业企业负荷类型分类：轻载/中载/最大负荷（UCI 钢厂 15 min 数据、Load_Type 标签审计为 3 种分时电价日模式、滞后/超前功率因数核对、规则基线 vs 随机森林、随机/按天/按时间切分与月份季节编码） | [works/2026-12-22-steel-load-type-classification](./works/2026-12-22-steel-load-type-classification/README.md) |
+| 2026-12-23 | 风电机组 SCADA 早期故障检测：正常行为模型与异常评分（CARE 四维评分、静态上限 vs PCA/自编码器+RMSE/马氏距离、独立时间块阈值校准、临界计数器去抖与季节覆盖消融） | [works/2026-12-23-care-wind-scada-anomaly](./works/2026-12-23-care-wind-scada-anomaly/README.md) |
