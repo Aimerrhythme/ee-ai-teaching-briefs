@@ -167,7 +167,7 @@
   - 课堂角度：用 CARE to Compare 公开的 3 个风场 36 台机组 SCADA 数据，只用正常运行段训练"正常行为模型"（如自编码器），用重构误差提前发现故障，并用 CARE 评分同时看检出率与误报，连接风电运维的预测性维护。
   - 参考：https://arxiv.org/abs/2404.10320 · https://zenodo.org/records/15846963 · https://github.com/aefdi/EnergyFaultDetector
 
-- [todo] pv-dust-image-classification | 光伏组件表面积灰图像分类与清洗决策 | 光伏, 积灰, 图像分类, 运维
+- [done] pv-dust-image-classification | 光伏组件表面积灰图像分类与清洗决策 | 光伏, 积灰, 图像分类, 运维
   - 课堂角度：用公开光伏板图像区分清洁与积灰，讲清图像分类的准确率/召回如何转成"要不要清洗"的运维决策；与已有 EL 隐裂分类主题区分：一个看表面污秽，一个看内部缺陷。
   - 参考：https://www.kaggle.com/datasets/safwanshamsir99/solar-photovoltaics-panell-for-dust-dectection
 ## 2026-12-18 补货

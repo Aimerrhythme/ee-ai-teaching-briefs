@@ -1,0 +1,6 @@
+# 参考资料（2026-12-28 光伏组件表面积灰图像分类与清洗决策）
+
+1. 公开数据集：Kaggle. *Solar Photovoltaics Panel for Dust Detection*（上传者 SafwanShamsir99，页面说明引用 SolNet 论文）。本次下载压缩包内为 `clean/` 502 张、`dirty/` 340 张，共 842 张 JPG。https://www.kaggle.com/datasets/safwanshamsir99/solar-photovoltaics-panell-for-dust-dectection
+2. 数据集论文（页面说明所引）：Md Saif Hassan Onim, Zubayar Mahatab Md Sakif, Adil Ahnaf, Ahsan Kabir, Abul Kalam Azad, Amanullah Maung Than Oo, Rafina Afreen, Sumaita Tanjim Hridy, Mahtab Hossain, Taskeed Jabid, Md Sawkat Ali. *SolNet: A Convolutional Neural Network for Detecting Dust on Solar Panels*. *Energies*, 2023, 16(1), 155（2022-12-23 在线发表）. DOI: `10.3390/en16010155`. https://www.mdpi.com/1996-1073/16/1/155 （论文介绍的数据集为 2231 张：clean 1130、dirty 1101）
+3. 轻量 CNN 论文：Ömer Faruk Alçin, Muzaffer Aslan, Ali Ari. *SolPowNet: Dust Detection on Photovoltaic Panels Using Convolutional Neural Networks*. *Electronics*, 2025, 14(21), 4230（2025-10-29 发表）. DOI: `10.3390/electronics14214230`. https://www.mdpi.com/2079-9292/14/21/4230
+4. 清洗决策框架：Bakht Muhammad Khan, Abdul Wadood, Hani Albalawi, Shahbaz Khan, Aadel Mohammed Alatwi, Omar H. Albalawi. *A Hybrid Ensemble-Based Intelligent Decision Framework for Risk-Aware Photovoltaic Panel Soiling Detection and Cleaning*. *Electronics*, 2026, 15(6), 1192（2026-03-12 发表）. DOI: `10.3390/electronics15061192`. https://www.mdpi.com/2079-9292/15/6/1192
