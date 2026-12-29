@@ -46,3 +46,4 @@
 | 2026-12-22 | 工业企业负荷类型分类：轻载/中载/最大负荷（UCI 钢厂 15 min 数据、Load_Type 标签审计为 3 种分时电价日模式、滞后/超前功率因数核对、规则基线 vs 随机森林、随机/按天/按时间切分与月份季节编码） | [works/2026-12-22-steel-load-type-classification](./works/2026-12-22-steel-load-type-classification/README.md) |
 | 2026-12-23 | 风电机组 SCADA 早期故障检测：正常行为模型与异常评分（CARE 四维评分、静态上限 vs PCA/自编码器+RMSE/马氏距离、独立时间块阈值校准、临界计数器去抖与季节覆盖消融） | [works/2026-12-23-care-wind-scada-anomaly](./works/2026-12-23-care-wind-scada-anomaly/README.md) |
 | 2026-12-28 | 光伏组件表面积灰图像分类与清洗决策（Kaggle 清洁/积灰组件图像 842 张、文件处理痕迹与元数据捷径 90.5%、随机切分 vs 按拍摄分组、跨导出方式迁移、判别阈值与 SI 三档清洗建议） | [works/2026-12-28-pv-dust-image-classification](./works/2026-12-28-pv-dust-image-classification/README.md) |
+| 2026-12-29 | 光伏组件红外热成像故障分类：热斑、二极管与遮挡识别（Raptor Maps 真实红外图像 20000 张、12 类、手工特征随机森林与轻量 CNN、类别加权、异常筛查阈值与低故障率下的精确率） | [works/2026-12-29-pv-ir-thermal-fault](./works/2026-12-29-pv-ir-thermal-fault/README.md) |
