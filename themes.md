@@ -172,7 +172,7 @@
   - 参考：https://www.kaggle.com/datasets/safwanshamsir99/solar-photovoltaics-panell-for-dust-dectection
 ## 2026-12-18 补货
 
-- [todo] pv-ir-thermal-fault | 光伏组件红外热成像故障分类：热斑、二极管与遮挡识别 | 光伏, 红外热成像, 热斑, 图像分类
+- [doing] pv-ir-thermal-fault | 光伏组件红外热成像故障分类：热斑、二极管与遮挡识别 | 光伏, 红外热成像, 热斑, 图像分类
   - 课堂角度：用 Raptor Maps 公开的 2 万张光伏红外图像（含热斑、旁路二极管故障、阴影、开路等 12 类），演示无人机巡检热图的轻量 CNN 多分类；与已有的 EL 隐裂和可见光积灰主题对照，帮学生分清不同检测手段适合查什么故障。
   - 参考：https://github.com/RaptorMaps/InfraredSolarModules · https://ai4earthscience.github.io/iclr-2020-workshop/papers/ai4earth22.pdf
 
