@@ -176,7 +176,7 @@
   - 课堂角度：用 Raptor Maps 公开的 2 万张光伏红外图像（含热斑、旁路二极管故障、阴影、开路等 12 类），演示无人机巡检热图的轻量 CNN 多分类；与已有的 EL 隐裂和可见光积灰主题对照，帮学生分清不同检测手段适合查什么故障。
   - 参考：https://github.com/RaptorMaps/InfraredSolarModules · https://ai4earthscience.github.io/iclr-2020-workshop/papers/ai4earth22.pdf
 
-- [todo] pmsm-rotor-temp-estimation | 永磁同步电机转子温度软测量：时序回归入门 | PMSM, 永磁同步电机, 温度预测, 软测量
+- [doing] pmsm-rotor-temp-estimation | 永磁同步电机转子温度软测量：时序回归入门 | PMSM, 永磁同步电机, 温度预测, 软测量
   - 课堂角度：转子高速旋转很难直接贴传感器测温，用帕德博恩大学公开台架数据，以定子电流、电压、转速与冷却液温度为输入，用线性回归/简单时序网络估计永磁体与定子绕组温度，帮学生理解电机热管理里的「虚拟传感器（软测量）」思路。
   - 参考：https://github.com/upb-lea/deep-pmsm
 
