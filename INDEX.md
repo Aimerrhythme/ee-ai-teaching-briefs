@@ -48,3 +48,4 @@
 | 2026-12-28 | 光伏组件表面积灰图像分类与清洗决策（Kaggle 清洁/积灰组件图像 842 张、文件处理痕迹与元数据捷径 90.5%、随机切分 vs 按拍摄分组、跨导出方式迁移、判别阈值与 SI 三档清洗建议） | [works/2026-12-28-pv-dust-image-classification](./works/2026-12-28-pv-dust-image-classification/README.md) |
 | 2026-12-29 | 光伏组件红外热成像故障分类：热斑、二极管与遮挡识别（Raptor Maps 真实红外图像 20000 张、12 类、手工特征随机森林与轻量 CNN、类别加权、异常筛查阈值与低故障率下的精确率） | [works/2026-12-29-pv-ir-thermal-fault](./works/2026-12-29-pv-ir-thermal-fault/README.md) |
 | 2026-12-30 | 永磁同步电机转子温度软测量：时序回归入门（帕德博恩大学真实台架数据 69 次测量、按完整测量记录划分、瞬时特征 vs 多时间尺度 EWMA、Ridge 与 MLP 估计永磁体和定子绕组温度、信息泄露对照） | [works/2026-12-30-pmsm-rotor-temp-estimation](./works/2026-12-30-pmsm-rotor-temp-estimation/README.md) |
+| 2026-12-31 | 电力电子磁芯损耗建模：非正弦 PWM 激励下的神经网络代理（普林斯顿 MagNet 真实 N87 数据 142871 条、正弦波/三角波/梯形波、Steinmetz 与 iGSE vs 含波形特征 MLP、高温外推对照） | [works/2026-12-31-magnet-core-loss-ml](./works/2026-12-31-magnet-core-loss-ml/README.md) |
