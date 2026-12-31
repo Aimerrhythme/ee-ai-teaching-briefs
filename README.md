@@ -1,5 +1,16 @@
 # 电气工程 × 人工智能 · 每日作品仓
 
+## English quick start
+
+These short Chinese-language teaching briefs connect power engineering and machine learning. Each [brief](INDEX.md) gives a method, sources and a discussion prompt. The experiments below provide an English entry point.
+
+- [PV modelling](works/2026-12-16-pvlib-hybrid-pv-ml/) · [Compare three solar scenarios in Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/02-solar.ipynb)
+- [Load forecasting](works/2026-12-09-tcn-load-forecast/) · [Fit a single day in Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/03-load-fit.ipynb)
+
+The notebooks illustrate baseline concepts. The linked briefs discuss more advanced methods.
+
+## 中文使用说明
+
 面向「电力系统 / 电气工程 + 机器学习」的**教辅向短作品**存档：结合当日公开资讯，围绕主题池写一篇可读短文（方法速览、仿真思路、文献/工具线索），供教学与课题讨论参考。
 
 > **边界**：本仓库作品是主题启发下的公开知识整理与教学笔记，**不是**本科生毕业论文代写，也不替代学生本人的仿真、实验与论文写作。
@@ -25,4 +36,4 @@
 
 ## 许可与隐私
 
-默认 Private。若改为 Public，请自行确认引用与图表版权；勿上传学生姓名、学号、未公开数据或成绩。
+本仓库公开可见。请保留原始来源，复用图表前核对授权范围。请勿上传学生姓名、学号、成绩或未公开数据。

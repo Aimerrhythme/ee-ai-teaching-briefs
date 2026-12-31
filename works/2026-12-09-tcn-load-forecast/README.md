@@ -117,3 +117,7 @@ y_hat(24) = Linear( h[:, :, 最后时刻] )
 ## 6. 免责声明
 
 本文为教学参考：负荷与温度数据全部由脚本合成（人为设定的日/周周期、空调项和高斯噪声），未包含节假日、极端天气、负荷转移和量测异常等实际因素；模型未做超参数调优，结果只说明方法特性，**不能作为电网调度、购电计划或工程投运依据**。文中数值均来自本目录脚本在作者机器上的一次运行（固定随机种子），换机器、换线程数或换版本可能略有不同。
+
+## 配套实验
+
+先跑[单日拟合实验](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/03-load-fit.ipynb)，比较同一条曲线上的样本内误差。再换用[全年数据](https://github.com/Aimerrhythme/ee-open-data-samples/tree/main/datasets/temperature-load)，按时间划分样本，讨论怎样设计与昨日同一时刻基线的公平对比。
