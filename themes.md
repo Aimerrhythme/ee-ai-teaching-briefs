@@ -180,7 +180,7 @@
   - 课堂角度：转子高速旋转很难直接贴传感器测温，用帕德博恩大学公开台架数据，以定子电流、电压、转速与冷却液温度为输入，用线性回归/简单时序网络估计永磁体与定子绕组温度，帮学生理解电机热管理里的「虚拟传感器（软测量）」思路。
   - 参考：https://github.com/upb-lea/deep-pmsm
 
-- [doing] magnet-core-loss-ml | 电力电子磁芯损耗建模：非正弦 PWM 激励下的神经网络代理 | 电力电子, 磁芯损耗, PWM, Steinmetz
+- [done] magnet-core-loss-ml | 电力电子磁芯损耗建模：非正弦 PWM 激励下的神经网络代理 | 电力电子, 磁芯损耗, PWM, Steinmetz
   - 课堂角度：开关电源里的电感与高频变压器常工作在三角波/梯形波等非正弦激励下，经典 Steinmetz 公式误差变大；借普林斯顿 MagNet 公开磁芯实测数据，对比公式估算与小型神经网络预测，把《电力电子技术》里的磁性元件损耗讲活。
   - 参考：https://github.com/PrincetonUniversity/magnet · https://mag-net.princeton.edu/
 
