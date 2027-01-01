@@ -195,3 +195,29 @@
 - [todo] lv-smart-meter-phase-id | 低压配电网户变相位辨识：基于智能电表电压时序的聚类 | 低压配网, 相位辨识, 智能电表, 聚类
   - 课堂角度：现场低压台区常出现单相用户 A/B/C 相接错或档案不准，导致三相不平衡；利用同一相用户电压波动高度相关的物理规律，对智能电表电压曲线算相关性并做聚类，让学生看到无监督学习如何解决配电运维的真实痛点。
   - 参考：https://github.com/AlexanderHoogsteyn/PhaseIdentification · https://arxiv.org/abs/2204.06372
+
+## 2027-01-01 补货
+
+- [todo] sdwpf-wind-gru | 风电场超短期功率预测：SDWPF 真实风机数据与 GRU 基线 | 风电, 功率预测, GRU, 时空数据
+  - 课堂角度：用百度 KDD Cup 2022 公开的 134 台风机 SCADA 数据（风速、风向、温度、桨距角、有功功率），先讲异常/缺测值如何处理，再用官方 GRU 基线做未来 48 小时出力预测，对照单机与全场聚合预测的误差差异，让学生体会风电预测的工程难点。
+  - 参考：https://arxiv.org/abs/2208.04360 · https://github.com/PaddlePaddle/PaddleSpatial/tree/main/apps/wpf_baseline_gru
+
+- [todo] uci-grid-stability-classification | 分散式智能电网稳定性判别：四节点星形电网的分类入门 | 电网稳定, 需求响应, 分类, 决策树
+  - 课堂角度：用 UCI 公开的「电网稳定性仿真数据」（1 个发电节点 + 3 个用户节点的反应时间 τ、功率 p、价格弹性 g），先用逻辑回归/决策树判断稳定与否，再看特征重要性，把「用户响应越慢越容易失稳」的物理直觉讲出来，非常适合专科第一堂 ML 分类课。
+  - 参考：https://archive.ics.uci.edu/dataset/471/electrical+grid+stability+simulated+data
+
+- [todo] gefcom-load-temperature-mlr | 负荷—温度多元线性回归：GEFCom 经典「Vanilla 基准」复现 | 负荷预测, 多元线性回归, 温度, 基准模型
+  - 课堂角度：以 GEFCom2014 负荷赛道为背景，只用温度的多项式项、小时、星期与月份交互项构建多元线性回归，复现负荷预测领域公认的「Vanilla 基准」，再和 LSTM 等深度模型对比，教学生先立可解释的基线再谈深度学习。
+  - 参考：https://doi.org/10.1016/j.ijforecast.2016.02.001
+
+- [todo] opf-ml-surrogate-intro | 最优潮流机器学习代理模型入门：用数据「学会」经济调度 | 最优潮流, 代理模型, 神经网络, 电力系统分析
+  - 课堂角度：从《电力系统分析》里的经济调度和潮流约束出发，用 pandapower 在 IEEE 小系统批量求解 OPF 生成样本，训练回归模型直接从负荷预测发电机出力，并检查越限率；再介绍 DeepMind 的大规模 OPFData 数据集，说明代理模型为何能把计算时间压到毫秒级。与实验工具 `dcopf-surrogate-dataset` 配套。
+  - 参考：https://arxiv.org/abs/2406.07234 · https://github.com/e2nIEE/pandapower
+
+- [todo] eis-battery-soh-gpr | 用电化学阻抗谱预测锂电池健康状态：高斯过程回归 | 锂电池, EIS, SOH, 高斯过程回归
+  - 课堂角度：以 Nature Communications 2020 年的公开研究为例，把不同频率下的阻抗实部/虚部作为特征，用高斯过程回归估计电池剩余容量并给出不确定度区间，把《电路》中的阻抗概念接到电池管理系统；与实验工具 `eis-nyquist-ecm-fit` 配套。
+  - 参考：https://doi.org/10.1038/s41467-020-15235-7
+
+- [todo] opsd-net-load-ramp-forecast | 高比例新能源下的净负荷「鸭子曲线」与傍晚爬坡预测 | 净负荷, 鸭子曲线, 爬坡, 负荷预测
+  - 课堂角度：用 Open Power System Data 的欧洲各国负荷与风光出力时序，算出「负荷减风光」的净负荷，观察春季午间低谷与傍晚陡坡，并用梯度提升树预测傍晚最大爬坡量，讲清新能源消纳对火电/储能调峰提出的新要求；与实验工具 `opsd-duck-curve-ramp` 配套。
+  - 参考：https://github.com/Open-Power-System-Data/time_series
