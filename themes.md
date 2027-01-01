@@ -184,7 +184,7 @@
   - 课堂角度：开关电源里的电感与高频变压器常工作在三角波/梯形波等非正弦激励下，经典 Steinmetz 公式误差变大；借普林斯顿 MagNet 公开磁芯实测数据，对比公式估算与小型神经网络预测，把《电力电子技术》里的磁性元件损耗讲活。
   - 参考：https://github.com/PrincetonUniversity/magnet · https://mag-net.princeton.edu/
 
-- [todo] citylearn-demand-response | 社区建筑微网需求响应：CityLearn 削峰填谷入门 | 需求响应, 削峰填谷, 社区微网, 强化学习
+- [done] citylearn-demand-response | 社区建筑微网需求响应：CityLearn 削峰填谷入门 | 需求响应, 削峰填谷, 社区微网, 强化学习
   - 课堂角度：用开源 CityLearn 仿真环境把光伏、储能与多栋建筑的冷热电负荷放在同一社区里，先跑基于规则的峰谷充放电基线，再对比强化学习策略在降峰谷差与降电费上的效果，适合专升本讲清「需求侧响应」的工程目标。
   - 参考：https://github.com/citylearn-project/CityLearn · https://www.citylearn.net/
 
